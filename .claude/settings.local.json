@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git -C /Users/mcclaskiem/Desktop/Projects/lbd-presentation log --oneline)",
+      "WebFetch(domain:revealjs.com)",
+      "WebFetch(domain:cdn.jsdelivr.net)"
+    ]
+  }
+}
