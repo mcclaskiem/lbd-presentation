@@ -3,7 +3,18 @@
     "allow": [
       "Bash(git -C /Users/mcclaskiem/Desktop/Projects/lbd-presentation log --oneline)",
       "WebFetch(domain:revealjs.com)",
-      "WebFetch(domain:cdn.jsdelivr.net)"
+      "WebFetch(domain:cdn.jsdelivr.net)",
+      "WebFetch(domain:commons.wikimedia.org)",
+      "Bash(curl -s \"https://commons.wikimedia.org/w/api.php?action=query&titles=File:Lewy_bodies_\\(alpha_synuclein_inclusions\\).svg&prop=imageinfo&iiprop=url%7Cextmetadata&format=json\")",
+      "Bash(python3 -m json.tool)",
+      "Bash(curl -s \"https://commons.wikimedia.org/w/api.php?action=query&titles=File:Lewy_body_alphaSynuclein.jpg%7CFile:Lewy_bodies_\\(alpha_synuclein_inclusions\\)_1.jpg%7CFile:Lewy_body.jpg&prop=imageinfo&iiprop=url%7Cextmetadata&format=json\")",
+      "Bash(curl -s \"https://commons.wikimedia.org/w/api.php?action=query&titles=File:Lewy_bodies_\\(alpha_synuclein_inclusions\\)_2.jpg%7CFile:Lewy_bodies_\\(alpha_synuclein_inclusions\\)_3.jpg%7CFile:Lewy_bodies_\\(alpha_synuclein_inclusions\\)_4.jpg%7CFile:Dorsal_motor_nucleus_of_Vagus_with_Lewy_body_pathology_\\(alpha_synucleinopathy\\).svg&prop=imageinfo&iiprop=url%7Cextmetadata&format=json\")",
+      "Bash(curl -s \"https://commons.wikimedia.org/w/api.php?action=query&titles=File:Lewy_bodies_\\(alpha_synuclein_inclusions\\).jpg&prop=imageinfo&iiprop=url%7Cextmetadata&format=json\")",
+      "Bash(curl -s \"https://commons.wikimedia.org/w/api.php?action=query&titles=File:Dorsal_motor_nucleus_of_Vagus_with_Lewy_body_pathology_\\(alpha_synucleinopathy\\).svg&prop=imageinfo&iiprop=url%7Cextmetadata&format=json\")",
+      "Bash(python3 -c \":*)",
+      "Bash(curl -s \"https://commons.wikimedia.org/w/api.php?action=query&titles=File:Lewy_bodies_\\(alpha_synuclein_inclusions\\)_1.jpg%7CFile:Lewy_bodies_\\(alpha_synuclein_inclusions\\)_2.jpg%7CFile:Lewy_bodies_\\(alpha_synuclein_inclusions\\)_3.jpg%7CFile:Lewy_bodies_\\(alpha_synuclein_inclusions\\)_4.jpg%7CFile:Lewy_bodies_\\(alpha_synuclein_inclusions\\).jpg&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&format=json\")",
+      "Bash(curl -s \"https://commons.wikimedia.org/w/api.php?action=query&titles=File:Lewy_bodies_\\(alpha_synuclein_inclusions\\)_1.jpg%7CFile:Lewy_bodies_\\(alpha_synuclein_inclusions\\)_2.jpg%7CFile:Lewy_bodies_\\(alpha_synuclein_inclusions\\)_3.jpg%7CFile:Lewy_bodies_\\(alpha_synuclein_inclusions\\)_4.jpg&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&format=json\")",
+      "Bash(curl -s \"https://commons.wikimedia.org/w/api.php?action=query&titles=File:Lewy_bodies_\\(alpha_synuclein_inclusions\\).svg&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&format=json\")"
     ]
   }
 }

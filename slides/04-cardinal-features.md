@@ -1,4 +1,4 @@
-<!-- .slide: data-background-color="#0a0a0f" -->
+<!-- .slide: data-background-color="#f4f5f7" -->
 
 <div class="slide-label">Diagnosis</div>
 

@@ -1,4 +1,4 @@
-<!-- .slide: class="title-slide" data-background-color="#0a0a0f" -->
+<!-- .slide: class="title-slide" data-background-color="#1e3a5f" -->
 
 <p class="subtitle">LRCC Paramedic Cohort 4</p>
 

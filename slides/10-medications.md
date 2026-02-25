@@ -1,4 +1,4 @@
-<!-- .slide: data-background-color="#0d0508" -->
+<!-- .slide: data-background-color="#fef2f2" -->
 
 <div class="slide-label danger">CRITICAL — Pharmacology</div>
 
