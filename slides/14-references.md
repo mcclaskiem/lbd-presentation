@@ -17,7 +17,7 @@
 </ul>
 
 <div class="info-box" style="margin-top:0.6em;">
-<p class="text-xs"><strong>Questions?</strong> &nbsp;|&nbsp; Recommend sharing the LBDA ER Risk Profile card with LBD families — it may be the most important thing you give them.</p>
+<p class="text-md"><strong>Questions?</strong></p>
 </div>
 
 Note:
