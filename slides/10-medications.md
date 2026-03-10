@@ -35,13 +35,13 @@ instability, hyperthermia, and rigidity that can be fatal.
 <li><span class="text-muted">Diphenhydramine</span> — use with caution; anticholinergic effects can worsen confusion</li>
 </ul>
 </div>
-<div class="info-box fragment fade-up" style="margin-top:0.6em;">
+<div class="info-box" style="margin-top:0.6em;">
 <p class="text-xs"><strong>For agitation:</strong> Verbal de-escalation first. If sedation required — low-dose benzodiazepine with airway monitoring. Never antipsychotics.</p>
 </div>
 </div>
 </div>
 
-<div class="warning-box fragment fade-up" style="margin-top:0.4em; border-color: var(--color-accent); background: rgba(245,158,11,0.08);">
+<div class="warning-box" style="margin-top:0.4em; border-color: var(--color-accent); background: rgba(245,158,11,0.08);">
 <div class="box-title" style="color: var(--color-accent);">If Family Says "Don't Give Haldol"</div>
 <p class="text-xs">Take it seriously. This is not a safety preference — it is a safety-critical medical history that should be treated with the same urgency as a documented allergy.</p>
 </div>

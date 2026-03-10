@@ -5,13 +5,13 @@
 ## What Is Lewy Body Dementia?
 
 <ul>
-<li class="fragment fade-up"><strong>2nd most common</strong> progressive dementia after Alzheimer's disease</li>
-<li class="fragment fade-up">Caused by abnormal <strong>alpha-synuclein protein deposits</strong> (Lewy bodies) in neurons of the brainstem, limbic system, and cortex</li>
-<li class="fragment fade-up">Named for <strong>Friedrich Lewy</strong> — discovered in 1912 while working in Alois Alzheimer's own lab</li>
-<li class="fragment fade-up">Two recognized subtypes: <strong>Dementia with Lewy Bodies (DLB)</strong> and <strong>Parkinson's Disease Dementia (PDD)</strong></li>
+<li class="fragment"><strong>2nd most common</strong> progressive dementia after Alzheimer's disease</li>
+<li class="fragment">Caused by abnormal <strong>alpha-synuclein protein deposits</strong> (Lewy bodies) in neurons of the brainstem, limbic system, and cortex</li>
+<li class="fragment">Named for <strong>Friedrich Lewy</strong> — discovered in 1912 while working in Alois Alzheimer's own lab</li>
+<li class="fragment">Two recognized subtypes: <strong>Dementia with Lewy Bodies (DLB)</strong> and <strong>Parkinson's Disease Dementia (PDD)</strong></li>
 </ul>
 
-<div class="stats-row fragment fade-up">
+<div class="stats-row">
 <div class="stat-callout">
 <span class="stat-number">1.4M</span>
 <span class="stat-label">Americans affected</span>

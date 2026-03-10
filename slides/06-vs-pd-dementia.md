@@ -8,7 +8,7 @@
 <p class="text-sm">Both DLB and PDD involve Lewy body pathology — <strong>they are the same disease spectrum.</strong></p>
 </div>
 
-<div class="accent-box fragment fade-up">
+<div class="accent-box">
 <p class="text-sm"><strong>The 1-Year Rule</strong></p>
 <p class="text-xs text-muted" style="margin-top:0.3em;">
 Cognitive symptoms within <strong>1 year</strong> of motor onset → <strong class="text-accent">DLB</strong><br>
@@ -16,7 +16,7 @@ Motor symptoms precede cognition by <strong>&gt;1 year</strong> → <strong clas
 </p>
 </div>
 
-<div class="timeline fragment fade-up" style="margin-top:0.9em;">
+<div class="timeline" style="margin-top:0.9em;">
 <div class="timeline-item">
 <div class="timeline-dot motor"></div>
 <div class="timeline-label">Motor</div>
@@ -34,7 +34,7 @@ Motor symptoms precede cognition by <strong>&gt;1 year</strong> → <strong clas
 </div>
 </div>
 
-<div class="warning-box fragment fade-up" style="margin-top:0.8em;">
+<div class="warning-box" style="margin-top:0.8em;">
 <div class="box-title">EMS Takeaway</div>
 <p class="text-xs">
 If a patient has a Parkinson's diagnosis AND dementia,

@@ -38,7 +38,7 @@ Alpha-synuclein Lewy bodies (dark deposits) in substantia nigra neurons · 60× 
 </div>
 </div>
 
-<div class="accent-box fragment fade-up" style="margin-top:0.3em;">
+<div class="accent-box" style="margin-top:0.3em;">
 <p class="text-xs">Unlike Alzheimer's, <strong>amyloid plaques are not the primary driver.</strong>
 The dual-neurotransmitter disruption is why drug interactions are so dangerous
 and why treatment is exceptionally difficult.</p>

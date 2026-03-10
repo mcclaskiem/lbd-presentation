@@ -10,19 +10,19 @@ LBD causes significant autonomic nervous system dysfunction — a major EMS haza
 
 <div class="two-col">
 <ul>
-<li class="fragment fade-up"><strong>Orthostatic hypotension</strong> — common and severe; patients fall, lose consciousness, appear to have syncope</li>
-<li class="fragment fade-up"><strong>BP swings dramatically</strong> — resuscitation and medication titration become unpredictable</li>
-<li class="fragment fade-up"><strong>Cardiac conduction abnormalities</strong> — increased sensitivity to QTc-prolonging drugs</li>
-<li class="fragment fade-up">Temperature dysregulation — impaired sweating response</li>
+<li class="fragment"><strong>Orthostatic hypotension</strong> — common and severe; patients fall, lose consciousness, appear to have syncope</li>
+<li class="fragment"><strong>BP swings dramatically</strong> — resuscitation and medication titration become unpredictable</li>
+<li class="fragment"><strong>Cardiac conduction abnormalities</strong> — increased sensitivity to QTc-prolonging drugs</li>
+<li class="fragment">Temperature dysregulation — impaired sweating response</li>
 </ul>
 <ul>
-<li class="fragment fade-up"><strong>Syncope and pre-syncope</strong> are common chief complaints</li>
-<li class="fragment fade-up">Urinary dysfunction, GI motility problems are common comorbidities</li>
-<li class="fragment fade-up">Dysphagia — elevated aspiration risk when altered</li>
+<li class="fragment"><strong>Syncope and pre-syncope</strong> are common chief complaints</li>
+<li class="fragment">Urinary dysfunction, GI motility problems are common comorbidities</li>
+<li class="fragment">Dysphagia — elevated aspiration risk when altered</li>
 </ul>
 </div>
 
-<div class="warning-box fragment fade-up">
+<div class="warning-box">
 <div class="box-title">Field Protocol</div>
 <p class="text-xs">A 12-lead ECG is warranted in <strong>any LBD patient presenting with LOC or syncope</strong> — prolonged QTc may already be present, and will affect your medication choices.</p>
 </div>

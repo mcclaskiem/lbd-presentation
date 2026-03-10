@@ -29,7 +29,7 @@
 
 .reveal {
   font-family: 'Inter', system-ui, sans-serif;
-  font-size: 30px;
+  font-size: 26px;
   color: var(--color-text);
 }
 
@@ -59,7 +59,8 @@
 .reveal ul li {
   padding-left: 1.4em;
   position: relative;
-  margin-bottom: 0.35em;
+  margin-bottom: 0.25em;
+  font-size: 0.9em;
 }
 
 .reveal ul li::before {
@@ -174,7 +175,6 @@
   padding: 0.6em 1em;
   margin: 0.5em 0;
   text-align: left;
-  animation: slide-in-left 0.4s ease-out;
 }
 
 .warning-box .box-title {
@@ -194,7 +194,6 @@
   padding: 0.6em 1em;
   margin: 0.5em 0;
   text-align: left;
-  animation: slide-in-left 0.4s ease-out;
 }
 
 .safe-box .box-title {
@@ -223,11 +222,6 @@
   padding: 0.6em 1em;
   margin: 0.5em 0;
   text-align: left;
-}
-
-@keyframes slide-in-left {
-  from { transform: translateX(-16px); opacity: 0; }
-  to   { transform: translateX(0);     opacity: 1; }
 }
 
 /* ── Comparison Table ─────────────────────────────────────── */
@@ -462,18 +456,6 @@
 }
 
 .ref-highlight strong { color: var(--color-primary); }
-
-/* ── Fragment animations ──────────────────────────────────── */
-.reveal .fragment.fade-up {
-  opacity: 0;
-  transform: translateY(18px);
-  transition: opacity 0.4s ease, transform 0.4s ease;
-}
-
-.reveal .fragment.fade-up.visible {
-  opacity: 1;
-  transform: translateY(0);
-}
 
 /* ── Misc utilities ───────────────────────────────────────── */
 .text-danger { color: var(--color-danger); }

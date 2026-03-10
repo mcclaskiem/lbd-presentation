@@ -5,12 +5,12 @@
 ## Psychiatric Symptoms & Behavioral Management
 
 <ul>
-<li class="fragment fade-up">Visual hallucinations are often <strong>non-distressing</strong> — do not aggressively treat unless patient is endangered by their behavior</li>
-<li class="fragment fade-up"><strong>Verbal de-escalation is first-line:</strong> calm tone, simple commands, reduce stimulation, involve familiar faces</li>
-<li class="fragment fade-up"><strong>Do not argue with or try to correct hallucinations</strong> — acknowledge and redirect instead</li>
-<li class="fragment fade-up"><strong>Physical restraints worsen agitation significantly</strong> and increase injury risk due to existing Parkinsonism</li>
-<li class="fragment fade-up">Benzos carry risk of <strong>paradoxical agitation and respiratory depression</strong> in elderly LBD patients — use only when absolutely required and monitor airway</li>
-<li class="fragment fade-up">Agitation is often worse in afternoon/evening — <em>sundowning pattern</em> is common</li>
+<li class="fragment">Visual hallucinations are often <strong>non-distressing</strong> — do not aggressively treat unless patient is endangered by their behavior</li>
+<li class="fragment"><strong>Verbal de-escalation is first-line:</strong> calm tone, simple commands, reduce stimulation, involve familiar faces</li>
+<li class="fragment"><strong>Do not argue with or try to correct hallucinations</strong> — acknowledge and redirect instead</li>
+<li class="fragment"><strong>Physical restraints worsen agitation significantly</strong> and increase injury risk due to existing Parkinsonism</li>
+<li class="fragment">Benzos carry risk of <strong>paradoxical agitation and respiratory depression</strong> in elderly LBD patients — use only when absolutely required and monitor airway</li>
+<li class="fragment">Agitation is often worse in afternoon/evening — <em>sundowning pattern</em> is common</li>
 </ul>
 
 Note:

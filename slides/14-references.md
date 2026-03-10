@@ -10,13 +10,13 @@
 </div>
 
 <ul class="ref-list">
-<li class="fragment fade-up">McKeith IG, et al. (2017). Diagnosis and management of dementia with Lewy bodies: Fourth consensus report of the DLB Consortium. <em>Neurology</em>, 89(1), 88–100.</li>
-<li class="fragment fade-up">Stinton C, et al. (2015). Pharmacological management of Lewy body dementia: A systematic review and meta-analysis. <em>American Journal of Psychiatry</em>, 172(8), 731–742.</li>
-<li class="fragment fade-up">National Institute on Aging — Lewy Body Dementia information and resources. <em>nia.nih.gov</em></li>
-<li class="fragment fade-up">Berk J, et al. (2022). Lewy body dementia for the emergency clinician. <em>Emergency Medicine Clinics of North America</em>.</li>
+<li class="fragment">McKeith IG, et al. (2017). Diagnosis and management of dementia with Lewy bodies: Fourth consensus report of the DLB Consortium. <em>Neurology</em>, 89(1), 88–100.</li>
+<li class="fragment">Stinton C, et al. (2015). Pharmacological management of Lewy body dementia: A systematic review and meta-analysis. <em>American Journal of Psychiatry</em>, 172(8), 731–742.</li>
+<li class="fragment">National Institute on Aging — Lewy Body Dementia information and resources. <em>nia.nih.gov</em></li>
+<li class="fragment">Berk J, et al. (2022). Lewy body dementia for the emergency clinician. <em>Emergency Medicine Clinics of North America</em>.</li>
 </ul>
 
-<div class="info-box fragment fade-up" style="margin-top:0.6em;">
+<div class="info-box" style="margin-top:0.6em;">
 <p class="text-xs"><strong>Questions?</strong> &nbsp;|&nbsp; Recommend sharing the LBDA ER Risk Profile card with LBD families — it may be the most important thing you give them.</p>
 </div>
 

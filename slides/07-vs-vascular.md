@@ -9,15 +9,15 @@
 <tr><th>Feature</th><th>Lewy Body Dementia</th><th>Vascular Dementia</th></tr>
 </thead>
 <tbody>
-<tr class="fragment fade-up"><td>Cause</td><td>Alpha-synuclein protein deposits</td><td>Strokes / chronic ischemia</td></tr>
-<tr class="fragment fade-up"><td>Onset pattern</td><td>Gradual, progressive</td><td>Stepwise following vascular events</td></tr>
-<tr class="fragment fade-up"><td>Motor deficits</td><td>Parkinsonism (rigidity, bradykinesia)</td><td>Reflect stroke location</td></tr>
-<tr class="fragment fade-up"><td>Visual hallucinations</td><td class="highlight-safe">Hallmark feature</td><td>Not typical</td></tr>
-<tr class="fragment fade-up"><td>Antipsychotic sensitivity</td><td class="highlight-danger">Severe — potential fatal reaction</td><td>Mild-moderate caution</td></tr>
+<tr class="fragment"><td>Cause</td><td>Alpha-synuclein protein deposits</td><td>Strokes / chronic ischemia</td></tr>
+<tr class="fragment"><td>Onset pattern</td><td>Gradual, progressive</td><td>Stepwise following vascular events</td></tr>
+<tr class="fragment"><td>Motor deficits</td><td>Parkinsonism (rigidity, bradykinesia)</td><td>Reflect stroke location</td></tr>
+<tr class="fragment"><td>Visual hallucinations</td><td class="highlight-safe">Hallmark feature</td><td>Not typical</td></tr>
+<tr class="fragment"><td>Antipsychotic sensitivity</td><td class="highlight-danger">Severe — potential fatal reaction</td><td>Mild-moderate caution</td></tr>
 </tbody>
 </table>
 
-<div class="accent-box fragment fade-up" style="margin-top:0.6em;">
+<div class="accent-box" style="margin-top:0.6em;">
 <p class="text-xs">
 <strong>EMS Relevance:</strong> LBD patients can present with sudden neurological changes
 that mimic stroke. Establish the patient's baseline with family before assuming
